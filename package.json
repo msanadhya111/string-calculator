@@ -9,6 +9,7 @@
     "jest": "^30.0.0"
   },
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "install": "npm install --save-dev jest babel-jest @babel/core @babel/preset-env"
   }
 }
