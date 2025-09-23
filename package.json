@@ -1,0 +1,14 @@
+{
+  "name": "string-calculator",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "babel-jest": "^30.1.1",
+    "jest": "^30.0.0"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+}
